@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mongo-express-config
+data:
+  ME_CONFIG_MONGODB_SERVER: "mongodb-service"
+
+
+
+
+
